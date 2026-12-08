@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/star-bath-systems-st-paul/sitemap.xml
+Sitemap: https://local-business-guides.github.io/star-bath-systems-st-paul/news-sitemap.xml
